@@ -1,0 +1,9 @@
+career,required_skills,description
+Data Scientist,"Python,Machine Learning,SQL,Statistics,Deep Learning,TensorFlow,Pandas,Scikit-learn,Data Visualization","Analyze complex datasets, build predictive models, and drive data-informed decisions using ML and statistical methods."
+Software Engineer,"JavaScript,Python,React,Node.js,SQL,Git,Docker,AWS,REST API,Agile","Design, develop, and maintain scalable software applications and systems."
+Business Analyst,"SQL,Excel,Power BI,Tableau,Agile,JIRA,Communication,Statistics,Project Management",Bridge business needs and technology solutions through requirements analysis and process improvement.
+Data Analyst,"SQL,Python,Excel,Tableau,Power BI,Statistics,Data Visualization,Pandas","Transform raw data into actionable insights through analysis, reporting, and visualization."
+Product Manager,"Agile,Scrum,JIRA,SQL,A/B Testing,Communication,Leadership,Figma,Project Management","Define product vision, roadmap, and strategy while coordinating cross-functional teams."
+Machine Learning Engineer,"Python,TensorFlow,PyTorch,Docker,Kubernetes,AWS,MLOps,Spark,CI/CD",Build and deploy production ML systems with focus on scalability and reliability.
+DevOps Engineer,"AWS,Docker,Kubernetes,CI/CD,Terraform,Linux,Python,Git,Jenkins","Automate infrastructure, deployments, and monitoring for reliable software delivery."
+UX Designer,"Figma,Adobe XD,Wireframing,Prototyping,UI/UX Design,User Research,Communication","Create intuitive user experiences through research, design, and prototyping."
